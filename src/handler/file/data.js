@@ -9,7 +9,7 @@ export const documents = [
     creationDate: '20/05/2024',
     documentType: 'Grant',
     language: 'EN',
-    approved: false
+    approved: true
   },
   {
     jpp: '219',
@@ -33,7 +33,7 @@ export const documents = [
     creationDate: '01/01/2025',
     documentType: 'Remittance',
     language: 'EN',
-    approved: false
+    approved: true
   },
   {
     jpp: '219',
@@ -81,7 +81,7 @@ export const documents = [
     creationDate: '27/08/2024',
     documentType: 'notice_of_assessment',
     language: 'CY',
-    approved: false
+    approved: true
   },
   {
     jpp: '219',
