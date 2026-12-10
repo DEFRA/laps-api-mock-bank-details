@@ -8,7 +8,8 @@ export const documents = [
     quarter: 'Q1',
     creationDate: '20/05/2024',
     documentType: 'Grant',
-    language: 'EN'
+    language: 'EN',
+    approved: false
   },
   {
     jpp: '219',
@@ -19,7 +20,8 @@ export const documents = [
     quarter: '',
     creationDate: '27/07/2024',
     documentType: 'Notice',
-    language: 'EN'
+    language: 'EN',
+    approved: true
   },
   {
     jpp: '219',
@@ -30,7 +32,8 @@ export const documents = [
     quarter: 'Q4',
     creationDate: '01/01/2025',
     documentType: 'Remittance',
-    language: 'EN'
+    language: 'EN',
+    approved: false
   },
   {
     jpp: '219',
@@ -41,7 +44,8 @@ export const documents = [
     quarter: 'Q3',
     creationDate: '2025-11-01',
     documentType: 'Remittance',
-    language: 'EN'
+    language: 'EN',
+    approved: false
   },
   {
     jpp: '219',
@@ -52,7 +56,8 @@ export const documents = [
     quarter: 'Q4',
     creationDate: '01/02/2026',
     documentType: 'Remittance',
-    language: 'EN'
+    language: 'EN',
+    approved: false
   },
   {
     jpp: '219',
@@ -63,7 +68,8 @@ export const documents = [
     quarter: 'Q1',
     creationDate: '15/06/2024',
     documentType: 'Grant',
-    language: 'CY'
+    language: 'CY',
+    approved: false
   },
   {
     jpp: '219',
@@ -74,7 +80,8 @@ export const documents = [
     quarter: '',
     creationDate: '27/08/2024',
     documentType: 'notice_of_assessment',
-    language: 'CY'
+    language: 'CY',
+    approved: false
   },
   {
     jpp: '219',
@@ -85,7 +92,8 @@ export const documents = [
     quarter: 'Q4',
     creationDate: '01/01/2025',
     documentType: 'Remittance',
-    language: 'CY'
+    language: 'CY',
+    approved: true
   },
   {
     jpp: '219',
@@ -96,7 +104,8 @@ export const documents = [
     quarter: 'Q1',
     creationDate: '20/05/2024',
     documentType: 'Grant',
-    language: 'CY'
+    language: 'CY',
+    approved: false
   },
   {
     jpp: '219',
@@ -107,7 +116,8 @@ export const documents = [
     quarter: '',
     creationDate: '27/04/2024',
     documentType: 'Notice',
-    language: 'CY'
+    language: 'CY',
+    approved: true
   },
   {
     jpp: '219',
@@ -118,7 +128,8 @@ export const documents = [
     quarter: 'Q3',
     creationDate: '01/11/2025',
     documentType: 'Remittance',
-    language: 'CY'
+    language: 'CY',
+    approved: false
   },
   {
     jpp: '219',
@@ -129,6 +140,7 @@ export const documents = [
     quarter: 'Q4',
     creationDate: '01/02/2026',
     documentType: 'Remittance',
-    language: 'CY'
+    language: 'CY',
+    approved: false
   }
 ]
